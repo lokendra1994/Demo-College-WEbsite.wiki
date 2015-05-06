@@ -1,0 +1,1 @@
+[alumini.jpg](https://cloud.githubusercontent.com/assets/9967967/7493284/ebeda2c8-f41c-11e4-880a-519ccf74fc16.jpg)
